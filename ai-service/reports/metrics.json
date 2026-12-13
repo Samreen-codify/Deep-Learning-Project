@@ -1,7 +1,7 @@
 {
   "available": true,
   "mode": "trained",
-  "generatedAt": "2026-11-23T05:36:03.393806+00:00",
+  "generatedAt": "2026-12-04T15:46:34.802528+00:00",
   "modelVersion": "image-cnn-efficientnet_b0-202611222045",
   "backbone": "efficientnet_b0",
   "classifier": {
