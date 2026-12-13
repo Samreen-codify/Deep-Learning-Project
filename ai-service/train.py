@@ -35,12 +35,10 @@ from app.config import BASE_DIR
 from app.training import (
     build_transforms,
     compute_class_weights,
-    compute_metrics,
     evaluate_loader,
     freeze_backbone,
     make_dataset,
     make_loader,
-    predict_loader,
     train_one_epoch,
     unfreeze_last_block,
 )
@@ -170,6 +168,14 @@ def run_epochs(
                 "validationLoss": round(val_loss, 4),
                 "validationAccuracy": metrics.get("accuracy", 0.0),
                 "validationF1": metrics.get("f1", 0.0),
+                "trainPrecision": train_metrics.get("precision"),
+                "trainRecall": train_metrics.get("recall"),
+                "trainF1": train_metrics.get("f1"),
+                "trainRocAuc": train_metrics.get("rocAuc"),
+                "trainConfusionMatrix": train_metrics.get("confusionMatrix"),
+                "validationPrecision": metrics.get("precision"),
+                "validationRecall": metrics.get("recall"),
+                "validationRocAuc": metrics.get("rocAuc"),
             }
         )
         print(
@@ -225,8 +231,8 @@ def train_final(args, device: torch.device) -> dict:
     if (root / "test").exists():
         test_dataset = make_dataset(root, "test", train=False)
         if len(test_dataset) > 0:
-            probabilities, labels = predict_loader(model, make_loader(test_dataset, args.batch_size), device)
-            test_metrics = compute_metrics(probabilities, labels)
+            test_loss, test_metrics = evaluate_loader(model, make_loader(test_dataset, args.batch_size), device)
+            test_metrics["loss"] = round(test_loss, 4)
             print("Test metrics:", json.dumps(test_metrics))
 
     version = f"image-cnn-{args.backbone}-{datetime.now(timezone.utc).strftime('%Y%m%d%H%M')}"
