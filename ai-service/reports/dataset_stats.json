@@ -1,0 +1,32 @@
+{
+  "dataset": "..\\dataset",
+  "counts": {
+    "train/genuine": 70,
+    "train/stock_or_reused": 69,
+    "val/genuine": 15,
+    "val/stock_or_reused": 15,
+    "test/genuine": 15,
+    "test/stock_or_reused": 15
+  },
+  "classTotals": {
+    "genuine": 100,
+    "stock_or_reused": 99
+  },
+  "imageSizes": {
+    "minWidth": 173,
+    "maxWidth": 1024,
+    "minHeight": 194,
+    "maxHeight": 1024,
+    "meanWidth": 535.0,
+    "meanHeight": 459.0
+  },
+  "duplicateClusters": [],
+  "duplicateCount": 0,
+  "leakage": [],
+  "manifestLeakage": [],
+  "duplicateTestPairs": 40,
+  "warnings": [
+    "Class 'stock_or_reused' has only 99 images; aim for 300-500 per class."
+  ],
+  "ok": true
+}

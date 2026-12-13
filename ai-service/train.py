@@ -19,6 +19,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+import matplotlib
 import numpy as np
 import torch
 import torch.nn as nn
@@ -26,12 +27,16 @@ from PIL import Image
 from sklearn.model_selection import StratifiedKFold
 from torch.utils.data import DataLoader, Dataset, Subset
 
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+
 from app.classifier import build_classifier
 from app.config import BASE_DIR
 from app.training import (
     build_transforms,
     compute_class_weights,
     compute_metrics,
+    evaluate_loader,
     freeze_backbone,
     make_dataset,
     make_loader,
@@ -82,9 +87,42 @@ def warn_small_classes(dataset) -> None:
         raise SystemExit(f"Expected exactly two class folders (genuine, stock_or_reused), found {sorted(counts)}")
 
 
+def save_training_artifacts(history: list[dict], best_epoch: int, reports_dir: Path) -> None:
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    history_path = reports_dir / "training_history.json"
+    history_path.write_text(
+        json.dumps({"bestEpoch": best_epoch, "epochs": history}, indent=2),
+        encoding="utf-8",
+    )
+
+    epochs = [entry["epoch"] for entry in history]
+    fig, axes = plt.subplots(1, 2, figsize=(10, 4))
+    axes[0].plot(epochs, [entry["trainLoss"] for entry in history], marker="o", label="Training")
+    axes[0].plot(epochs, [entry["validationLoss"] for entry in history], marker="o", label="Validation")
+    axes[0].set_title("Loss")
+    axes[0].set_xlabel("Epoch")
+    axes[0].set_ylabel("Cross-entropy loss")
+    axes[0].legend()
+    axes[0].grid(True, alpha=0.3)
+
+    axes[1].plot(epochs, [entry["trainAccuracy"] for entry in history], marker="o", label="Training")
+    axes[1].plot(epochs, [entry["validationAccuracy"] for entry in history], marker="o", label="Validation")
+    axes[1].set_title("Accuracy")
+    axes[1].set_xlabel("Epoch")
+    axes[1].set_ylabel("Accuracy")
+    axes[1].set_ylim(0, 1.05)
+    axes[1].legend()
+    axes[1].grid(True, alpha=0.3)
+
+    fig.tight_layout()
+    fig.savefig(reports_dir / "training_curves.png", dpi=150)
+    plt.close(fig)
+
+
 def run_epochs(
     model,
     train_loader,
+    train_eval_loader,
     val_loader,
     backbone: str,
     epochs: int,
@@ -93,11 +131,13 @@ def run_epochs(
     class_weights: torch.Tensor,
     device: torch.device,
     patience: int = 3,
-) -> tuple[dict, dict]:
+) -> tuple[dict, dict, list[dict], int]:
     criterion = nn.CrossEntropyLoss(weight=class_weights.to(device))
     best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
     best_score = -1.0
     best_metrics: dict = {}
+    best_epoch = 0
+    history: list[dict] = []
     stale = 0
 
     for epoch in range(epochs):
@@ -117,19 +157,31 @@ def run_epochs(
                     ],
                     weight_decay=1e-4,
                 )
-        train_loss = train_one_epoch(model, train_loader, optimizer, criterion, device)
-        probabilities, labels = predict_loader(model, val_loader, device)
-        metrics = compute_metrics(probabilities, labels)
-        val_loss = float(-np.mean(labels * np.log(probabilities + 1e-9) + (1 - labels) * np.log(1 - probabilities + 1e-9)))
-        score = metrics.get("f1", 0.0) if len(set(labels.tolist())) > 1 else -val_loss
+        train_one_epoch(model, train_loader, optimizer, criterion, device)
+        train_loss, train_metrics = evaluate_loader(model, train_eval_loader, device)
+        train_accuracy = train_metrics.get("accuracy", 0.0)
+        val_loss, metrics = evaluate_loader(model, val_loader, device)
+        score = metrics.get("f1", 0.0) if metrics.get("rocAuc") is not None else -val_loss
+        history.append(
+            {
+                "epoch": epoch + 1,
+                "trainLoss": round(train_loss, 4),
+                "trainAccuracy": round(train_accuracy, 4),
+                "validationLoss": round(val_loss, 4),
+                "validationAccuracy": metrics.get("accuracy", 0.0),
+                "validationF1": metrics.get("f1", 0.0),
+            }
+        )
         print(
-            f"epoch {epoch + 1:02d}/{epochs} | train loss {train_loss:.4f} | val loss {val_loss:.4f} "
-            f"| val F1 {metrics.get('f1', 0):.3f} | val acc {metrics.get('accuracy', 0):.3f}"
+            f"epoch {epoch + 1:02d}/{epochs} | train loss {train_loss:.4f} | train acc {train_accuracy:.3f} "
+            f"| val loss {val_loss:.4f} | val F1 {metrics.get('f1', 0):.3f} "
+            f"| val acc {metrics.get('accuracy', 0):.3f}"
         )
         if score > best_score:
             best_score = score
             best_metrics = metrics
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
+            best_epoch = epoch + 1
             stale = 0
         else:
             stale += 1
@@ -138,23 +190,26 @@ def run_epochs(
                 break
 
     model.load_state_dict(best_state)
-    return best_state, best_metrics
+    return best_state, best_metrics, history, best_epoch
 
 
 def train_final(args, device: torch.device) -> dict:
     root = Path(args.data_dir)
     train_dataset = make_dataset(root, "train", train=True)
+    train_eval_dataset = make_dataset(root, "train", train=False)
     val_dataset = make_dataset(root, "val", train=False)
     warn_small_classes(train_dataset)
 
     class_weights = compute_class_weights(train_dataset)
     train_loader = make_loader(train_dataset, args.batch_size, shuffle=True)
+    train_eval_loader = make_loader(train_eval_dataset, args.batch_size)
     val_loader = make_loader(val_dataset, args.batch_size)
 
     model = build_classifier(args.backbone, num_classes=2, pretrained=True).to(device)
-    _, val_metrics = run_epochs(
+    _, val_metrics, history, best_epoch = run_epochs(
         model,
         train_loader,
+        train_eval_loader,
         val_loader,
         args.backbone,
         args.epochs,
@@ -164,6 +219,7 @@ def train_final(args, device: torch.device) -> dict:
         device,
         args.patience,
     )
+    save_training_artifacts(history, best_epoch, Path(args.reports_dir))
 
     test_metrics = {}
     if (root / "test").exists():
@@ -180,14 +236,27 @@ def train_final(args, device: torch.device) -> dict:
         "classes": CLASSES,
         "model_version": version,
         "metrics": {"validation": val_metrics, "test": test_metrics},
+        "training_history": history,
+        "best_epoch": best_epoch,
         "threshold": 0.5,
         "trained_at": datetime.now(timezone.utc).isoformat(),
     }
     model_dir = Path(args.model_dir)
     model_dir.mkdir(parents=True, exist_ok=True)
     torch.save(checkpoint, model_dir / "image_cnn.pt")
-    (model_dir / "image_cnn_meta.json").write_text(json.dumps(checkpoint["metrics"], indent=2))
-    return {"version": version, "validation": val_metrics, "test": test_metrics}
+    metadata = {
+        **checkpoint["metrics"],
+        "trainingHistory": history,
+        "bestEpoch": best_epoch,
+    }
+    (model_dir / "image_cnn_meta.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
+    return {
+        "version": version,
+        "validation": val_metrics,
+        "test": test_metrics,
+        "trainingHistory": history,
+        "bestEpoch": best_epoch,
+    }
 
 
 def cross_validate(args, device: torch.device) -> dict:
@@ -206,9 +275,14 @@ def cross_validate(args, device: torch.device) -> dict:
         )
         weights = weights.sum() / (2 * weights)
         model = build_classifier(args.backbone, num_classes=2, pretrained=True).to(device)
-        _, metrics = run_epochs(
+        train_eval_ds = FolderListDataset(
+            [samples[i] for i in train_idx],
+            build_transforms(train=False),
+        )
+        _, metrics, _, _ = run_epochs(
             model,
             DataLoader(train_ds, batch_size=args.batch_size, shuffle=True),
+            DataLoader(train_eval_ds, batch_size=args.batch_size),
             DataLoader(val_ds, batch_size=args.batch_size),
             args.backbone,
             args.epochs,
@@ -233,6 +307,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Train RentSaathi image fraud classifier")
     parser.add_argument("--data-dir", default=str(BASE_DIR.parent / "dataset"))
     parser.add_argument("--model-dir", default=str(BASE_DIR / "models"))
+    parser.add_argument("--reports-dir", default=str(BASE_DIR / "reports"))
     parser.add_argument("--backbone", default="efficientnet_b0", choices=["efficientnet_b0", "resnet18", "resnet50"])
     parser.add_argument("--epochs", type=int, default=12)
     parser.add_argument("--freeze-epochs", type=int, default=2)

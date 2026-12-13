@@ -130,3 +130,15 @@ def compute_metrics(probabilities: np.ndarray, labels: np.ndarray, threshold: fl
     else:
         metrics["rocAuc"] = None
     return metrics
+
+
+@torch.no_grad()
+def evaluate_loader(model, loader: DataLoader, device: torch.device) -> tuple[float, dict]:
+    probabilities, labels = predict_loader(model, loader, device)
+    metrics = compute_metrics(probabilities, labels)
+    if len(labels) == 0:
+        return 0.0, metrics
+    loss = float(
+        -np.mean(labels * np.log(probabilities + 1e-9) + (1 - labels) * np.log(1 - probabilities + 1e-9))
+    )
+    return loss, metrics

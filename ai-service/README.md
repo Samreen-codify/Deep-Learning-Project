@@ -107,6 +107,9 @@ Labels: `verified` < 35, `suspicious` 35–65, `high_risk` > 65 (configurable).
 
 ## Training the image classifier (Stage C)
 
+The authorized team dataset and trained checkpoint are stored with Git LFS. Install Git LFS before
+cloning or pulling the repository to retrieve those files.
+
 ```bash
 # from ai-service/, after dataset-tools produced ../dataset
 python train.py --data-dir ../dataset --epochs 12 --backbone efficientnet_b0
@@ -115,7 +118,10 @@ python evaluate.py --data-dir ../dataset
 
 `train.py` uses a frozen backbone first (linear probe), then unfreezes the last block, applies
 strong augmentation, class weights and early stopping. It warns when a class has fewer than 100
-images. `--cv 5` runs stratified 5-fold cross-validation on train+val.
+images. Per-epoch training and validation loss/accuracy are saved to
+`reports/training_history.json`, with the curves plotted in `reports/training_curves.png`. Training
+metrics are measured on the unaugmented training split for comparison with validation metrics.
+`--cv 5` runs stratified 5-fold cross-validation on train+val.
 
 `evaluate.py` writes `reports/metrics.json` (precision, recall, F1, ROC-AUC, confusion matrix) and
 `reports/confusion_matrix.png`. It also evaluates duplicate recall on

@@ -32,11 +32,7 @@ venv/
 htmlcov/
 .coverage
 
-# AI models & datasets (never commit weights or data)
-dataset/
-!dataset/.gitkeep
-raw/
-!raw/.gitkeep
+# AI training images and checkpoints are stored with Git LFS.
 models/*.pt
 models/*.pth
 models/*.onnx
@@ -44,6 +40,7 @@ models/*.pkl
 *.pt
 *.pth
 *.onnx
+!ai-service/models/image_cnn.pt
 
 # Firebase emulator / debug logs
 firebase-debug.log
@@ -68,3 +65,5 @@ Thumbs.db
 .agent_tmp/
 ai-service/reports/*.png
 !ai-service/reports/.gitkeep
+!ai-service/reports/confusion_matrix.png
+!ai-service/reports/training_curves.png

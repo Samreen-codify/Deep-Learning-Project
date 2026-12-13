@@ -1,0 +1,9 @@
+{
+  "createdAt": "2026-12-13T12:20:06.162896+00:00",
+  "copiesPerOriginal": 0,
+  "variantsCreated": 0,
+  "variantsSkippedForLeakage": 0,
+  "duplicateTestPairs": 40,
+  "variants": [],
+  "skippedLeakage": []
+}

@@ -22,8 +22,8 @@ dataset-tools/  Dataset collection helpers: organize, augment, stats
 firebase/       Firestore rules + indexes, Storage rules
 branding/       Original logo, generated icon/transparent assets, design tokens (tokens.json)
 docs/           Data model, AI contracts, design system
-dataset/        Local training data (git-ignored, .gitkeep only)
-raw/            Raw collected photos (git-ignored, .gitkeep only)
+dataset/        Curated training data (private team repository, stored with Git LFS)
+raw/            Raw collected photos (private team repository, stored with Git LFS)
 ```
 
 Architecture:

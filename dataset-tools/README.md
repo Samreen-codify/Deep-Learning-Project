@@ -1,7 +1,7 @@
 # RentSaathi dataset tools
 
-Helpers for the three-stage AI plan: **bootstrap → collect → trained**. No dataset is committed to
-git; only these tools are.
+Helpers for the three-stage AI plan: **bootstrap → collect → trained**. The team dataset is stored
+in the private repository with Git LFS; install Git LFS before cloning or pulling to retrieve it.
 
 ## Install
 

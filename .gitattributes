@@ -1,0 +1,15 @@
+raw/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+raw/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+raw/**/*.png filter=lfs diff=lfs merge=lfs -text
+raw/**/*.webp filter=lfs diff=lfs merge=lfs -text
+raw/**/*.bmp filter=lfs diff=lfs merge=lfs -text
+raw/**/*.tif filter=lfs diff=lfs merge=lfs -text
+raw/**/*.tiff filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.png filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.webp filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.bmp filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.tif filter=lfs diff=lfs merge=lfs -text
+dataset/**/*.tiff filter=lfs diff=lfs merge=lfs -text
+ai-service/models/image_cnn.pt filter=lfs diff=lfs merge=lfs -text

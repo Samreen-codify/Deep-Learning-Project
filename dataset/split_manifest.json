@@ -1,0 +1,2223 @@
+{
+  "createdAt": "2026-12-13T12:00:00.176345+00:00",
+  "seed": 42,
+  "hashThreshold": 8,
+  "rawDir": "raw",
+  "splits": {
+    "train": {
+      "genuine": 70,
+      "stock_or_reused": 69
+    },
+    "val": {
+      "genuine": 15,
+      "stock_or_reused": 15
+    },
+    "test": {
+      "genuine": 15,
+      "stock_or_reused": 15
+    }
+  },
+  "totals": {
+    "genuine": 100,
+    "stock_or_reused": 99
+  },
+  "groups": [
+    {
+      "groupId": "genuine-6b8fd8f49c",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\1-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\1-g_d9ce7ff0.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-c137556a88",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\10-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\10-g_99f90f23.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-8e5a271ce0",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\100-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\100-g_124245b3.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-20c1f15d91",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\11-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\11-g_69f6046b.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-226c9598f1",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\12-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\12-g_fe9ee96c.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-c9f727e127",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\13-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\13-g_56b60485.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-113d9faa96",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\14-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\14-g_76d0ea42.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-e9bb081fc3",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\15-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\15-g_be7de675.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-180e38e13d",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\16-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\16-g_3b836546.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-5dc75ed4e7",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\17-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\17-g_5a02f51e.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-a964fe932e",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\18-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\18-g_40929de9.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-a89f4fa964",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\19-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\19-g_dec3dcba.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-22a6eb4e20",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\2-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\2-g_957b79e1.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-0cd708e288",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\20-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\20-g_e747e3a2.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-b64c2975bf",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\21-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\21-g_2401836d.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-5821da2678",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\22-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\22-g_f3f8f2e0.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-d4c0fb0446",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\23-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\23-g_9ab36400.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-b6f7a6f1b6",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\24-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\24-g_63541d45.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-1173038e57",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\25-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\25-g_824e94ec.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-2338e00fd6",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\26-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\26-g_7943243c.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-30e5ebcc96",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\27-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\27-g_38a2ebba.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-085562936d",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\28-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\28-g_259d3077.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-c3a106eaf1",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\29-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\29-g_35fdd200.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-e9654d8e81",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\3-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\3-g_2ffb448e.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-0f7b1ff079",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\30-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\30-g_81164a3a.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-b5971bce41",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\31-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\31-g_53b77f40.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-70ee5a8e88",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\32-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\32-g_92fa5699.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-4dfa231b0f",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\33-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\33-g_463378da.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-88407b46f1",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\34-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\34-g_21d3725a.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-6d42cb35e9",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\35-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\35-g_83770a17.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-7989006c80",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\36-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\36-g_99e35137.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-0313c5e63d",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\37-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\37-g_1a7ae11c.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-6ff9faa06e",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\38-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\38-g_5da95da1.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-3c5c53f620",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\39-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\39-g_057c93f6.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-b17d5f9265",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\4-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\4-g_edb33b98.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-452e259657",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\40-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\40-g_6ded9c11.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-8eda20afc2",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\41-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\41-g_e6890801.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-81f3c6b675",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\42-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\42-g_d54be3cd.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-f98ac8391c",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\43-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\43-g_aa370d0e.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-7d51a8056f",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\44-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\44-g_390e485b.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-1f48c7c6c2",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\45-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\45-g_b17cb32e.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-d2c02ef6d6",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\46-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\46-g_53258226.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-af486ecc2d",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\47-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\47-g_b7a4dcee.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-e589eedaf9",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\48-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\48-g_823aa286.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-eaf54a284f",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\49-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\49-g_c7eec483.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-1b66647696",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\5-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\5-g_f5e01cf2.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-4ef0a37916",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\50-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\50-g_b57cff5f.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-058f41ad0b",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\51-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\51-g_2365b8ea.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-ba877f77c3",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\52-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\52-g_4d84d124.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-9b621c1a78",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\53-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\53-g_551fd122.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-c8658bbfdf",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\54-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\54-g_d06ab817.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-bf24e42fa6",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\55-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\55-g_6b941d7f.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-04366cf8f8",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\56-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\56-g_a1461d94.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-95119ceba7",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\57-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\57-g_6f4fcf5c.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-cb1d2cf0f5",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\58-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\58-g_d6e2ac5a.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-8174df932f",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\59-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\59-g_dca6d097.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-677cc37af4",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\6-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\6-g_3b5567d3.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-5eb5d94713",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\60-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\60-g_91f552a5.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-ef7d6b5797",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\61-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\61-g_d9742072.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-729df1a8e8",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\62-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\62-g_8265713c.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-49efd2d95d",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\63-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\63-g_6b57af6d.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-ba812ec4b7",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\64-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\64-g_bd6c0aa4.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-5d3d439bbe",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\65-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\65-g_d77cd2e2.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-1395667a17",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\66-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\66-g_5e550838.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-125fbd6e5d",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\67-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\67-g_eb472dd8.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-f722150c08",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\68-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\68-g_a202a8f4.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-10ad7c7087",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\69-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\69-g_1c9a1851.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-c1b9a5eb44",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\7-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\7-g_db6ff63e.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-0dcb29de32",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\70-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\70-g_c0b6a94b.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-6494dcf729",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\71-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\71-g_005ea8e4.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-e265ab81cc",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\72-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\72-g_ba34d63f.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-bc481b5605",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\73-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\73-g_5466651f.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-d7ed35ff64",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\74-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\74-g_bf45ab95.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-9751e7998a",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\75-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\75-g_d36423f0.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-a8bd199b9d",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\76-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\76-g_06d636d6.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-50ec500ee9",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\77-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\77-g_ac6bc632.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-35ce8ac6ed",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\78-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\78-g_a674051e.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-46d087d7ec",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\79-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\79-g_5ec5175f.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-20145b1686",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\8-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\8-g_fd180d91.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-d06c81b0e3",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\80-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\80-g_bf3bf75d.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-63ddaf2a7d",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\81-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\81-g_83758eec.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-a6eb975fe3",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\82-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\82-g_d459f7c4.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-2c9bf49e61",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\83-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\83-g_dcdb22a7.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-62c619ee5c",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\84-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\84-g_c9f12e47.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-5843f2593c",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\85-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\85-g_9534a5d7.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-2dbf08d69e",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\86-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\86-g_9ed76bf3.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-7656f3618d",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\87-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\87-g_56c19d23.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-3fcde1d1d7",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\88-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\88-g_ace48c1a.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-e79282f1ce",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\89-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\89-g_03513b73.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-7841730530",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\9-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\9-g_45104476.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-4860ddacd2",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\90-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\90-g_8494aca4.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-794f79533a",
+      "label": "genuine",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\genuine\\91-g.png"
+      ],
+      "outputFiles": [
+        "test\\genuine\\91-g_6060782d.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-91633cae65",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\92-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\92-g_685565ae.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-e0b92bb718",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\93-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\93-g_24b27a39.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-07c7e2db87",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\94-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\94-g_14aaabd3.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-c1e5ebe7fb",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\95-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\95-g_60c92ed5.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-0ef713708b",
+      "label": "genuine",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\genuine\\96-g.png"
+      ],
+      "outputFiles": [
+        "val\\genuine\\96-g_36637ff0.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-61154f2ab5",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\97-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\97-g_a2ef37d9.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-81c28c5a86",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\98-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\98-g_93c7f525.jpg"
+      ]
+    },
+    {
+      "groupId": "genuine-fd17851bb4",
+      "label": "genuine",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\genuine\\99-g.png"
+      ],
+      "outputFiles": [
+        "train\\genuine\\99-g_57126081.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-1563940f81",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\1-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\1-f_925b70ed.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-4403bfad86",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\10-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\10-f_9d0bffef.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-2a4fe4e6c5",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\100-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\100-f_944a1f53.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-5d969bf511",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\11-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\11-f_c71c9376.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-ef21d4eb36",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\12-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\12-f_e3aec5e3.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-f54033f99c",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\13-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\13-f_38f64bf0.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-0f34e5997c",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\14-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\14-f_ca728c15.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-429ebdea6b",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\15-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\15-f_703351f1.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-9c68c1cbd8",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\16-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\16-f_b85f0cf8.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-6706c5e388",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\17-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\17-f_dc136367.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-3bb26ccee7",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\18-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\18-f_8330a131.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-c1a9e3ce55",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\19-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\19-f_54fea0bc.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-894dbf97c2",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\2-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\2-f_b90f6a32.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-6353861008",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\20-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\20-f_67057bab.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-d4ec11952c",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\21-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\21-f_b966e57b.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-eb1683acdc",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\22-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\22-f_9e11651d.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a5fb8845f6",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\23-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\23-f_ed8f2d1e.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-68927d0a39",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\24-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\24-f_0849f548.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-51d020acd2",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\25-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\25-f_13085c29.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-5de76cff94",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\26-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\26-f_8f4b3200.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-90f49f9d3e",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\27-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\27-f_ec95a7d7.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-adc2688d9e",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\28-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\28-f_b46adb31.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-0b536b9aab",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\29-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\29-f_c9a9316e.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-bf3f46abb8",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\3-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\3-f_543b71b9.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-c0cb53a39b",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\30-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\30-f_a81025b0.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a9f1c8035e",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\31-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\31-f_1cb21f0b.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-33a55b53df",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\32-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\32-f_b72d50af.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-0b2282f51b",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\33-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\33-f_44d85011.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-cd9ce79de8",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\34-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\34-f_03271334.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-3a0c3819a9",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\35-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\35-f_79866181.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-47f0f06919",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\36-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\36-f_f7c36a28.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-25deedc9b7",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\37-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\37-f_f48fdfa2.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-30d510d560",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\38-.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\38-_cae7f2a0.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-cb35480351",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\39-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\39-f_3dfa219b.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a4daa7034e",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\4-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\4-f_7c5f0691.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-769ae95940",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\40-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\40-f_ea114ba2.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-bfecc00671",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\41-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\41-f_b4ef092b.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-25b4ced745",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\42-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\42-f_f29c0d00.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-e6bccd1c50",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\43-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\43-f_17df7648.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-f2910b1afc",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\44-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\44-f_6904bc0c.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-caff7d4450",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\45-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\45-f_caa18f25.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-1141ecc903",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\46-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\46-f_21b8cb55.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-44927957d6",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\47-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\47-f_4733f693.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a0adc3222d",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\48-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\48-f_8306d86e.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-f7c1fa800e",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\49-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\49-f_25c57bf3.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-df5dc058c3",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\5-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\5-f_6ea0e5e6.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-29e79657f6",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\50-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\50-f_6becf557.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-592f6931d8",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\51-f.png"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\51-f_f9c47a50.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-5b5c1abce9",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\52-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\52-f_7ae59435.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-9d53eb735e",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\53-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\53-f_d86dae8e.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-5250177be6",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\54-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\54-f_23d058f4.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-73263b8254",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\55-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\55-f_5749ae83.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-c5fcbe7fc9",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\56-f.jpg"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\56-f_db697669.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-27d126b8eb",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\57-f.jpg"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\57-f_f55d100a.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-08858dbb93",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\58-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\58-f_1d9ed41c.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-7c572e1ad4",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\59-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\59-f_fffcc532.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-ba55c170a4",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\6-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\6-f_a4e2a66e.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a76705229c",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\60-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\60-f_691c3c4b.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-9d6f32ae45",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\61-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\61-f_a95b4160.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-6a0934d856",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\62-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\62-f_085d1971.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-1a2d910b0d",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\63-f.jpg"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\63-f_edf12d1b.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-7ade2229ea",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\65-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\65-f_fb57ea76.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-3c3242131f",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\66-f.jpg"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\66-f_6d9c3945.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-8dd1a790ad",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\67-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\67-f_5bd26ecd.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-491b11498c",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\68-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\68-f_aa683f06.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-9528e61347",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\69-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\69-f_6380c06c.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-b050e72d70",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\7-f.png"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\7-f_e4e3838f.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-af98cf1a2d",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\70-f.jpg"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\70-f_43f3810d.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-1dbd30a1b4",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\71-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\71-f_436db9fb.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-316217b3e1",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\72-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\72-f_b83faa7f.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-50580ad87a",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\73-f.jpg"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\73-f_18cf26ff.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-1093922514",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\74-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\74-f_639bd5ec.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-c3a6c712ed",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\75-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\75-f_a31d52f2.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-02c41897fd",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\76-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\76-f_d82d7222.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-4bb0e0add9",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\77-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\77-f_8be9bec8.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-de2292ffcc",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\78-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\78-f_9605c372.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-28693f898c",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\79-f.jpg"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\79-f_16208749.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-689ea537c4",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\8-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\8-f_a2a9bf54.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a99bc45d76",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\80-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\80-f_6782e4cf.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-7069863ace",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\81-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\81-f_1f44b115.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-1e0a706015",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\82-f.webp"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\82-f_150debbe.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-5b65432a6e",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\83-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\83-f_7043b0df.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-dc1713a457",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\84-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\84-f_ace24066.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-82f2b40837",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\85-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\85-f_d525de31.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-32bd79bde6",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\86-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\86-f_a5c4c310.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-913c95e7b6",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\87-f.jpg"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\87-f_505ee653.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-0ad805fdaa",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\88-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\88-f_3aef0eaa.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-f15316c508",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\89-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\89-f_e64109fe.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-a6c1804d34",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\9-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\9-f_315cf20a.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-2c7fc63248",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\90-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\90-f_69c423fb.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-67f9eca023",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\91-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\91-f_6a1397ff.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-3e2d97b3d2",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\92-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\92-f_250fccf3.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-dade6a49ca",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\93-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\93-f_39130f8f.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-564c62df4e",
+      "label": "stock_or_reused",
+      "split": "test",
+      "sourceFiles": [
+        "raw\\stock\\94-f.jpg"
+      ],
+      "outputFiles": [
+        "test\\stock_or_reused\\94-f_f3bd0bbf.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-628e36f7c1",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\95-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\95-f_79e83832.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-ba8351cf89",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\96-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\96-f_c1a23850.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-b9fe42d47a",
+      "label": "stock_or_reused",
+      "split": "val",
+      "sourceFiles": [
+        "raw\\stock\\97-f.jpg"
+      ],
+      "outputFiles": [
+        "val\\stock_or_reused\\97-f_c4414af6.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-3232158448",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\98-f.jpg"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\98-f_15ecf506.jpg"
+      ]
+    },
+    {
+      "groupId": "stock_or_reused-721d2ec2ce",
+      "label": "stock_or_reused",
+      "split": "train",
+      "sourceFiles": [
+        "raw\\stock\\99-f.png"
+      ],
+      "outputFiles": [
+        "train\\stock_or_reused\\99-f_04d488c8.jpg"
+      ]
+    }
+  ],
+  "skippedDuplicates": [],
+  "warnings": [],
+  "augmentedAt": "2026-12-13T12:20:06.161619+00:00",
+  "augmentation": {
+    "copiesPerOriginal": 0,
+    "variantsCreated": 0,
+    "duplicateTestPairs": 40
+  }
+}
