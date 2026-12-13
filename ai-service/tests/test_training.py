@@ -25,6 +25,13 @@ def test_evaluate_loader_returns_loss_and_accuracy() -> None:
     assert 0 < loss < 1
     assert metrics["accuracy"] == 1.0
 
+    _, high_threshold_metrics = evaluate_loader(
+        model, loader, torch.device("cpu"), threshold=0.8
+    )
+
+    assert high_threshold_metrics["accuracy"] == 0.5
+    assert high_threshold_metrics["threshold"] == 0.8
+
 
 def test_save_training_artifacts_writes_history_and_curves(tmp_path) -> None:
     history = [

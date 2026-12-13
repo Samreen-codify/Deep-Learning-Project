@@ -133,9 +133,11 @@ def compute_metrics(probabilities: np.ndarray, labels: np.ndarray, threshold: fl
 
 
 @torch.no_grad()
-def evaluate_loader(model, loader: DataLoader, device: torch.device) -> tuple[float, dict]:
+def evaluate_loader(
+    model, loader: DataLoader, device: torch.device, threshold: float = 0.5
+) -> tuple[float, dict]:
     probabilities, labels = predict_loader(model, loader, device)
-    metrics = compute_metrics(probabilities, labels)
+    metrics = compute_metrics(probabilities, labels, threshold=threshold)
     if len(labels) == 0:
         return 0.0, metrics
     loss = float(

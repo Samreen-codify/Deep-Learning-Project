@@ -28,7 +28,7 @@ from app.classifier import build_classifier  # noqa: E402
 from app.config import BASE_DIR  # noqa: E402
 from app.embeddings import ImageEmbedder  # noqa: E402
 from app.hashing import compare_hash_sets, compute_hashes  # noqa: E402
-from app.training import compute_metrics, make_dataset, make_loader, predict_loader  # noqa: E402
+from app.training import evaluate_loader, make_dataset, make_loader  # noqa: E402
 
 BRAND_PRIMARY = "#A20224"
 BRAND_BROWN = "#764002"
@@ -45,8 +45,10 @@ def evaluate_classifier(args, device: torch.device) -> dict:
     model.eval().to(device)
 
     dataset = make_dataset(Path(args.data_dir), args.split, train=False)
-    probabilities, labels = predict_loader(model, make_loader(dataset, args.batch_size), device)
-    metrics = compute_metrics(probabilities, labels, threshold=args.threshold)
+    loss, metrics = evaluate_loader(
+        model, make_loader(dataset, args.batch_size), device, threshold=args.threshold
+    )
+    metrics["loss"] = round(loss, 4)
 
     matrix = np.array(metrics["confusionMatrix"])
     fig, ax = plt.subplots(figsize=(4.5, 4))
