@@ -1,9 +1,84 @@
 {
   "available": true,
   "mode": "trained",
-  "generatedAt": "2026-12-13T15:42:57.605477+00:00",
-  "modelVersion": "image-cnn-efficientnet_b0-202612131541",
+  "generatedAt": "2026-12-20T13:05:30.074010+00:00",
+  "modelVersion": "image-cnn-efficientnet_b0-202612201304",
   "backbone": "efficientnet_b0",
+  "training": {
+    "train": {
+      "samples": 139,
+      "accuracy": 0.9928,
+      "balancedAccuracy": 0.9929,
+      "precision": 0.9857,
+      "recall": 1.0,
+      "f1": 0.9928,
+      "macroF1": 0.9928,
+      "specificity": 0.9857,
+      "matthewsCorrelation": 0.9857,
+      "confusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "threshold": 0.5,
+      "rocAuc": 1.0,
+      "prAuc": 1.0
+    },
+    "validation": {
+      "samples": 30,
+      "accuracy": 1.0,
+      "balancedAccuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "macroF1": 1.0,
+      "specificity": 1.0,
+      "matthewsCorrelation": 1.0,
+      "confusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "threshold": 0.5,
+      "rocAuc": 1.0,
+      "prAuc": 1.0
+    },
+    "test": {
+      "samples": 30,
+      "accuracy": 0.9667,
+      "balancedAccuracy": 0.9667,
+      "precision": 1.0,
+      "recall": 0.9333,
+      "f1": 0.9655,
+      "macroF1": 0.9666,
+      "specificity": 1.0,
+      "matthewsCorrelation": 0.9354,
+      "confusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "threshold": 0.5,
+      "rocAuc": 0.9956,
+      "prAuc": 0.9958,
+      "loss": 0.1302
+    }
+  },
   "classifier": {
     "split": "test",
     "threshold": 0.5,
@@ -12,22 +87,27 @@
       "stock_or_reused"
     ],
     "samples": 30,
-    "accuracy": 0.7667,
+    "accuracy": 0.9667,
+    "balancedAccuracy": 0.9667,
     "precision": 1.0,
-    "recall": 0.5333,
-    "f1": 0.6957,
+    "recall": 0.9333,
+    "f1": 0.9655,
+    "macroF1": 0.9666,
+    "specificity": 1.0,
+    "matthewsCorrelation": 0.9354,
     "confusionMatrix": [
       [
         15,
         0
       ],
       [
-        7,
-        8
+        1,
+        14
       ]
     ],
-    "rocAuc": 0.9333,
-    "loss": 0.5373
+    "rocAuc": 0.9956,
+    "prAuc": 0.9958,
+    "loss": 0.1302
   },
   "duplicateDetection": {
     "available": true,

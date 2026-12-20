@@ -66,7 +66,12 @@ def evaluate_classifier(args, device: torch.device) -> dict:
     reports.mkdir(parents=True, exist_ok=True)
     fig.savefig(reports / "confusion_matrix.png", dpi=150)
     plt.close(fig)
-    return {"metrics": metrics, "modelVersion": checkpoint.get("model_version", "unknown"), "backbone": backbone}
+    return {
+        "metrics": metrics,
+        "training": checkpoint.get("metrics", {}),
+        "modelVersion": checkpoint.get("model_version", "unknown"),
+        "backbone": backbone,
+    }
 
 
 def evaluate_duplicates(args) -> dict:
@@ -150,6 +155,7 @@ def main() -> int:
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "modelVersion": classifier["modelVersion"],
         "backbone": classifier["backbone"],
+        "training": classifier["training"],
         "classifier": {
             "split": args.split,
             "threshold": args.threshold,

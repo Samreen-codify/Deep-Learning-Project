@@ -7,7 +7,7 @@ Designed for small datasets and CPU-only laptops:
   * optional stratified k-fold cross-validation
 
 Usage:
-  python train.py --data-dir ../dataset --epochs 12 --backbone efficientnet_b0
+  python train.py --data-dir ../dataset --epochs 50 --backbone efficientnet_b0
   python train.py --data-dir ../dataset --cv 5
 """
 from __future__ import annotations
@@ -18,6 +18,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Callable
 
 import matplotlib
 import numpy as np
@@ -85,11 +86,24 @@ def warn_small_classes(dataset) -> None:
         raise SystemExit(f"Expected exactly two class folders (genuine, stock_or_reused), found {sorted(counts)}")
 
 
-def save_training_artifacts(history: list[dict], best_epoch: int, reports_dir: Path) -> None:
+def save_training_artifacts(
+    history: list[dict],
+    best_epoch: int,
+    reports_dir: Path,
+    overfit_epoch: int | None = None,
+) -> None:
     reports_dir.mkdir(parents=True, exist_ok=True)
     history_path = reports_dir / "training_history.json"
     history_path.write_text(
-        json.dumps({"bestEpoch": best_epoch, "epochs": history}, indent=2),
+        json.dumps(
+            {
+                "bestEpoch": best_epoch,
+                "overfitDetected": overfit_epoch is not None,
+                "overfitEpoch": overfit_epoch,
+                "epochs": history,
+            },
+            indent=2,
+        ),
         encoding="utf-8",
     )
 
@@ -103,11 +117,17 @@ def save_training_artifacts(history: list[dict], best_epoch: int, reports_dir: P
     axes[0].legend()
     axes[0].grid(True, alpha=0.3)
 
-    axes[1].plot(epochs, [entry["trainAccuracy"] for entry in history], marker="o", label="Training")
-    axes[1].plot(epochs, [entry["validationAccuracy"] for entry in history], marker="o", label="Validation")
-    axes[1].set_title("Accuracy")
+    axes[1].plot(epochs, [entry["trainF1"] for entry in history], marker="o", label="Training F1")
+    axes[1].plot(epochs, [entry["validationF1"] for entry in history], marker="o", label="Validation F1")
+    axes[1].plot(
+        epochs,
+        [entry["validationPrAuc"] for entry in history],
+        marker="o",
+        label="Validation PR-AUC",
+    )
+    axes[1].set_title("Classification metrics")
     axes[1].set_xlabel("Epoch")
-    axes[1].set_ylabel("Accuracy")
+    axes[1].set_ylabel("Score")
     axes[1].set_ylim(0, 1.05)
     axes[1].legend()
     axes[1].grid(True, alpha=0.3)
@@ -129,14 +149,18 @@ def run_epochs(
     class_weights: torch.Tensor,
     device: torch.device,
     patience: int = 3,
-) -> tuple[dict, dict, list[dict], int]:
+    on_epoch: Callable[[list[dict], int, int | None], None] | None = None,
+) -> tuple[dict, dict, list[dict], int, int | None]:
     criterion = nn.CrossEntropyLoss(weight=class_weights.to(device))
     best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
-    best_score = -1.0
+    best_score: tuple[float, float, float] = (-1.0, -1.0, float("-inf"))
     best_metrics: dict = {}
     best_epoch = 0
     history: list[dict] = []
-    stale = 0
+    best_validation_loss = float("inf")
+    train_loss_at_best_validation = float("inf")
+    rising_validation_loss_epochs = 0
+    overfit_epoch: int | None = None
 
     for epoch in range(epochs):
         if epoch < freeze_epochs:
@@ -157,46 +181,76 @@ def run_epochs(
                 )
         train_one_epoch(model, train_loader, optimizer, criterion, device)
         train_loss, train_metrics = evaluate_loader(model, train_eval_loader, device)
-        train_accuracy = train_metrics.get("accuracy", 0.0)
         val_loss, metrics = evaluate_loader(model, val_loader, device)
-        score = metrics.get("f1", 0.0) if metrics.get("rocAuc") is not None else -val_loss
+        score = (
+            metrics.get("prAuc") if metrics.get("prAuc") is not None else metrics.get("f1", 0.0),
+            metrics.get("f1", 0.0),
+            -val_loss,
+        )
+        if val_loss < best_validation_loss:
+            best_validation_loss = val_loss
+            train_loss_at_best_validation = train_loss
+            rising_validation_loss_epochs = 0
+        elif train_loss < train_loss_at_best_validation and val_loss > best_validation_loss:
+            rising_validation_loss_epochs += 1
+        else:
+            rising_validation_loss_epochs = 0
+
+        validation_f1 = metrics.get("f1", 0.0)
         history.append(
             {
                 "epoch": epoch + 1,
                 "trainLoss": round(train_loss, 4),
-                "trainAccuracy": round(train_accuracy, 4),
+                "trainAccuracy": train_metrics.get("accuracy", 0.0),
                 "validationLoss": round(val_loss, 4),
                 "validationAccuracy": metrics.get("accuracy", 0.0),
-                "validationF1": metrics.get("f1", 0.0),
+                "validationF1": validation_f1,
+                "trainValidationLossGap": round(val_loss - train_loss, 4),
                 "trainPrecision": train_metrics.get("precision"),
                 "trainRecall": train_metrics.get("recall"),
                 "trainF1": train_metrics.get("f1"),
                 "trainRocAuc": train_metrics.get("rocAuc"),
+                "trainPrAuc": train_metrics.get("prAuc"),
+                "trainBalancedAccuracy": train_metrics.get("balancedAccuracy"),
                 "trainConfusionMatrix": train_metrics.get("confusionMatrix"),
                 "validationPrecision": metrics.get("precision"),
                 "validationRecall": metrics.get("recall"),
                 "validationRocAuc": metrics.get("rocAuc"),
+                "validationPrAuc": metrics.get("prAuc"),
+                "validationBalancedAccuracy": metrics.get("balancedAccuracy"),
+                "validationSpecificity": metrics.get("specificity"),
+                "validationMacroF1": metrics.get("macroF1"),
+                "validationMatthewsCorrelation": metrics.get("matthewsCorrelation"),
+                "validationConfusionMatrix": metrics.get("confusionMatrix"),
+                "risingValidationLossEpochs": rising_validation_loss_epochs,
             }
         )
         print(
-            f"epoch {epoch + 1:02d}/{epochs} | train loss {train_loss:.4f} | train acc {train_accuracy:.3f} "
-            f"| val loss {val_loss:.4f} | val F1 {metrics.get('f1', 0):.3f} "
-            f"| val acc {metrics.get('accuracy', 0):.3f}"
+            f"epoch {epoch + 1:02d}/{epochs} | train loss {train_loss:.4f} "
+            f"| val loss {val_loss:.4f} | val F1 {validation_f1:.3f} "
+            f"| val balanced acc {metrics.get('balancedAccuracy')} "
+            f"| val PR-AUC {metrics.get('prAuc')}"
         )
         if score > best_score:
             best_score = score
             best_metrics = metrics
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
             best_epoch = epoch + 1
-            stale = 0
-        else:
-            stale += 1
-            if stale >= patience:
-                print(f"Early stopping at epoch {epoch + 1} (no improvement for {patience} epochs).")
-                break
+        if on_epoch:
+            on_epoch(history, best_epoch, overfit_epoch)
+        if rising_validation_loss_epochs >= patience:
+            overfit_epoch = epoch + 1
+            history[-1]["overfitDetected"] = True
+            print(
+                f"Overfitting detected at epoch {overfit_epoch}: validation loss rose for "
+                f"{patience} epochs while training loss continued to fall."
+            )
+            if on_epoch:
+                on_epoch(history, best_epoch, overfit_epoch)
+            break
 
     model.load_state_dict(best_state)
-    return best_state, best_metrics, history, best_epoch
+    return best_state, best_metrics, history, best_epoch, overfit_epoch
 
 
 def train_final(args, device: torch.device) -> dict:
@@ -212,7 +266,8 @@ def train_final(args, device: torch.device) -> dict:
     val_loader = make_loader(val_dataset, args.batch_size)
 
     model = build_classifier(args.backbone, num_classes=2, pretrained=True).to(device)
-    _, val_metrics, history, best_epoch = run_epochs(
+    reports_dir = Path(args.reports_dir)
+    _, val_metrics, history, best_epoch, overfit_epoch = run_epochs(
         model,
         train_loader,
         train_eval_loader,
@@ -224,8 +279,11 @@ def train_final(args, device: torch.device) -> dict:
         class_weights,
         device,
         args.patience,
+        on_epoch=lambda epoch_history, selected_epoch, detected_epoch: save_training_artifacts(
+            epoch_history, selected_epoch, reports_dir, detected_epoch
+        ),
     )
-    save_training_artifacts(history, best_epoch, Path(args.reports_dir))
+    _, train_metrics = evaluate_loader(model, train_eval_loader, device)
 
     test_metrics = {}
     if (root / "test").exists():
@@ -241,9 +299,11 @@ def train_final(args, device: torch.device) -> dict:
         "backbone": args.backbone,
         "classes": CLASSES,
         "model_version": version,
-        "metrics": {"validation": val_metrics, "test": test_metrics},
+        "metrics": {"train": train_metrics, "validation": val_metrics, "test": test_metrics},
         "training_history": history,
         "best_epoch": best_epoch,
+        "overfit_detected": overfit_epoch is not None,
+        "overfit_epoch": overfit_epoch,
         "threshold": 0.5,
         "trained_at": datetime.now(timezone.utc).isoformat(),
     }
@@ -254,14 +314,19 @@ def train_final(args, device: torch.device) -> dict:
         **checkpoint["metrics"],
         "trainingHistory": history,
         "bestEpoch": best_epoch,
+        "overfitDetected": overfit_epoch is not None,
+        "overfitEpoch": overfit_epoch,
     }
     (model_dir / "image_cnn_meta.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
     return {
         "version": version,
+        "train": train_metrics,
         "validation": val_metrics,
         "test": test_metrics,
         "trainingHistory": history,
         "bestEpoch": best_epoch,
+        "overfitDetected": overfit_epoch is not None,
+        "overfitEpoch": overfit_epoch,
     }
 
 
@@ -285,7 +350,7 @@ def cross_validate(args, device: torch.device) -> dict:
             [samples[i] for i in train_idx],
             build_transforms(train=False),
         )
-        _, metrics, _, _ = run_epochs(
+        _, metrics, _, _, _ = run_epochs(
             model,
             DataLoader(train_ds, batch_size=args.batch_size, shuffle=True),
             DataLoader(train_eval_ds, batch_size=args.batch_size),
@@ -315,11 +380,16 @@ def main() -> int:
     parser.add_argument("--model-dir", default=str(BASE_DIR / "models"))
     parser.add_argument("--reports-dir", default=str(BASE_DIR / "reports"))
     parser.add_argument("--backbone", default="efficientnet_b0", choices=["efficientnet_b0", "resnet18", "resnet50"])
-    parser.add_argument("--epochs", type=int, default=12)
+    parser.add_argument("--epochs", type=int, default=50)
     parser.add_argument("--freeze-epochs", type=int, default=2)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--lr", type=float, default=1e-3)
-    parser.add_argument("--patience", type=int, default=3)
+    parser.add_argument(
+        "--patience",
+        type=int,
+        default=5,
+        help="Consecutive rising-validation-loss epochs with falling training loss before stopping.",
+    )
     parser.add_argument("--cv", type=int, default=0, help="Optional stratified k-fold cross-validation (e.g. 5)")
     parser.add_argument("--device", default="cpu")
     args = parser.parse_args()

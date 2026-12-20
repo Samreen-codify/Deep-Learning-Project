@@ -1,92 +1,154 @@
 {
-  "bestEpoch": 2,
+  "bestEpoch": 39,
+  "overfitDetected": true,
+  "overfitEpoch": 47,
   "epochs": [
     {
       "epoch": 1,
-      "trainLoss": 0.6178,
-      "trainAccuracy": 0.7482,
-      "validationLoss": 0.5556,
-      "validationAccuracy": 0.9,
-      "validationF1": 0.9032,
-      "trainPrecision": 0.7237,
-      "trainRecall": 0.7971,
-      "trainF1": 0.7586,
-      "trainRocAuc": 0.7907,
+      "trainLoss": 0.5703,
+      "trainAccuracy": 0.7986,
+      "validationLoss": 0.5211,
+      "validationAccuracy": 0.8,
+      "validationF1": 0.8,
+      "trainValidationLossGap": -0.0492,
+      "trainPrecision": 0.8154,
+      "trainRecall": 0.7681,
+      "trainF1": 0.791,
+      "trainRocAuc": 0.8778,
+      "trainPrAuc": 0.8829,
+      "trainBalancedAccuracy": 0.7983,
       "trainConfusionMatrix": [
         [
-          49,
-          21
+          58,
+          12
         ],
         [
-          14,
-          55
+          16,
+          53
         ]
       ],
-      "validationPrecision": 0.875,
-      "validationRecall": 0.9333,
-      "validationRocAuc": 0.9644
+      "validationPrecision": 0.8,
+      "validationRecall": 0.8,
+      "validationRocAuc": 0.9422,
+      "validationPrAuc": 0.9466,
+      "validationBalancedAccuracy": 0.8,
+      "validationSpecificity": 0.8,
+      "validationMacroF1": 0.8,
+      "validationMatthewsCorrelation": 0.6,
+      "validationConfusionMatrix": [
+        [
+          12,
+          3
+        ],
+        [
+          3,
+          12
+        ]
+      ],
+      "risingValidationLossEpochs": 0
     },
     {
       "epoch": 2,
-      "trainLoss": 0.5068,
-      "trainAccuracy": 0.8705,
-      "validationLoss": 0.4269,
-      "validationAccuracy": 1.0,
-      "validationF1": 1.0,
-      "trainPrecision": 0.8696,
-      "trainRecall": 0.8696,
-      "trainF1": 0.8696,
-      "trainRocAuc": 0.9337,
+      "trainLoss": 0.4891,
+      "trainAccuracy": 0.8345,
+      "validationLoss": 0.4579,
+      "validationAccuracy": 0.8333,
+      "validationF1": 0.8571,
+      "trainValidationLossGap": -0.0312,
+      "trainPrecision": 0.7738,
+      "trainRecall": 0.942,
+      "trainF1": 0.8497,
+      "trainRocAuc": 0.9559,
+      "trainPrAuc": 0.9594,
+      "trainBalancedAccuracy": 0.8353,
       "trainConfusionMatrix": [
         [
-          61,
-          9
+          51,
+          19
         ],
         [
-          9,
-          60
+          4,
+          65
         ]
       ],
-      "validationPrecision": 1.0,
+      "validationPrecision": 0.75,
       "validationRecall": 1.0,
-      "validationRocAuc": 1.0
+      "validationRocAuc": 0.9822,
+      "validationPrAuc": 0.986,
+      "validationBalancedAccuracy": 0.8333,
+      "validationSpecificity": 0.6667,
+      "validationMacroF1": 0.8286,
+      "validationMatthewsCorrelation": 0.7071,
+      "validationConfusionMatrix": [
+        [
+          10,
+          5
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
     },
     {
       "epoch": 3,
-      "trainLoss": 0.4412,
-      "trainAccuracy": 0.8849,
-      "validationLoss": 0.3671,
-      "validationAccuracy": 1.0,
-      "validationF1": 1.0,
-      "trainPrecision": 0.8732,
-      "trainRecall": 0.8986,
-      "trainF1": 0.8857,
-      "trainRocAuc": 0.96,
+      "trainLoss": 0.4258,
+      "trainAccuracy": 0.8921,
+      "validationLoss": 0.3902,
+      "validationAccuracy": 0.9333,
+      "validationF1": 0.9375,
+      "trainValidationLossGap": -0.0356,
+      "trainPrecision": 0.8649,
+      "trainRecall": 0.9275,
+      "trainF1": 0.8951,
+      "trainRocAuc": 0.9791,
+      "trainPrAuc": 0.9808,
+      "trainBalancedAccuracy": 0.8923,
       "trainConfusionMatrix": [
         [
-          61,
-          9
+          60,
+          10
         ],
         [
-          7,
-          62
+          5,
+          64
         ]
       ],
-      "validationPrecision": 1.0,
+      "validationPrecision": 0.8824,
       "validationRecall": 1.0,
-      "validationRocAuc": 1.0
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9333,
+      "validationSpecificity": 0.8667,
+      "validationMacroF1": 0.933,
+      "validationMatthewsCorrelation": 0.8745,
+      "validationConfusionMatrix": [
+        [
+          13,
+          2
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
     },
     {
       "epoch": 4,
-      "trainLoss": 0.3955,
+      "trainLoss": 0.3792,
       "trainAccuracy": 0.9065,
-      "validationLoss": 0.328,
-      "validationAccuracy": 1.0,
-      "validationF1": 1.0,
+      "validationLoss": 0.3492,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": -0.03,
       "trainPrecision": 0.8784,
       "trainRecall": 0.942,
       "trainF1": 0.9091,
-      "trainRocAuc": 0.9714,
+      "trainRocAuc": 0.9847,
+      "trainPrAuc": 0.9858,
+      "trainBalancedAccuracy": 0.9067,
       "trainConfusionMatrix": [
         [
           61,
@@ -97,34 +159,1918 @@
           65
         ]
       ],
-      "validationPrecision": 1.0,
+      "validationPrecision": 0.9375,
       "validationRecall": 1.0,
-      "validationRocAuc": 1.0
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
     },
     {
       "epoch": 5,
-      "trainLoss": 0.3502,
-      "trainAccuracy": 0.9137,
-      "validationLoss": 0.2841,
-      "validationAccuracy": 1.0,
-      "validationF1": 1.0,
-      "trainPrecision": 0.9254,
-      "trainRecall": 0.8986,
-      "trainF1": 0.9118,
-      "trainRocAuc": 0.9797,
+      "trainLoss": 0.3439,
+      "trainAccuracy": 0.9424,
+      "validationLoss": 0.3147,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": -0.0292,
+      "trainPrecision": 0.9178,
+      "trainRecall": 0.971,
+      "trainF1": 0.9437,
+      "trainRocAuc": 0.9901,
+      "trainPrAuc": 0.9906,
+      "trainBalancedAccuracy": 0.9427,
       "trainConfusionMatrix": [
         [
-          65,
-          5
+          64,
+          6
         ],
         [
-          7,
-          62
+          2,
+          67
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 6,
+      "trainLoss": 0.306,
+      "trainAccuracy": 0.9496,
+      "validationLoss": 0.2799,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": -0.0261,
+      "trainPrecision": 0.9559,
+      "trainRecall": 0.942,
+      "trainF1": 0.9489,
+      "trainRocAuc": 0.993,
+      "trainPrAuc": 0.9932,
+      "trainBalancedAccuracy": 0.9496,
+      "trainConfusionMatrix": [
+        [
+          67,
+          3
+        ],
+        [
+          4,
+          65
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 7,
+      "trainLoss": 0.2814,
+      "trainAccuracy": 0.964,
+      "validationLoss": 0.2599,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": -0.0215,
+      "trainPrecision": 0.9444,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9645,
+      "trainRocAuc": 0.995,
+      "trainPrAuc": 0.9953,
+      "trainBalancedAccuracy": 0.9642,
+      "trainConfusionMatrix": [
+        [
+          66,
+          4
+        ],
+        [
+          1,
+          68
         ]
       ],
       "validationPrecision": 1.0,
       "validationRecall": 1.0,
-      "validationRocAuc": 1.0
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 8,
+      "trainLoss": 0.2578,
+      "trainAccuracy": 0.9784,
+      "validationLoss": 0.235,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": -0.0228,
+      "trainPrecision": 0.9714,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9784,
+      "trainRocAuc": 0.9961,
+      "trainPrAuc": 0.9962,
+      "trainBalancedAccuracy": 0.9785,
+      "trainConfusionMatrix": [
+        [
+          68,
+          2
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 9,
+      "trainLoss": 0.2388,
+      "trainAccuracy": 0.9712,
+      "validationLoss": 0.2238,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": -0.015,
+      "trainPrecision": 0.9577,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9714,
+      "trainRocAuc": 0.9973,
+      "trainPrAuc": 0.9974,
+      "trainBalancedAccuracy": 0.9713,
+      "trainConfusionMatrix": [
+        [
+          67,
+          3
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 10,
+      "trainLoss": 0.2207,
+      "trainAccuracy": 0.9712,
+      "validationLoss": 0.1992,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": -0.0215,
+      "trainPrecision": 0.9577,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9714,
+      "trainRocAuc": 0.9971,
+      "trainPrAuc": 0.9972,
+      "trainBalancedAccuracy": 0.9713,
+      "trainConfusionMatrix": [
+        [
+          67,
+          3
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 11,
+      "trainLoss": 0.2054,
+      "trainAccuracy": 0.964,
+      "validationLoss": 0.201,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": -0.0044,
+      "trainPrecision": 0.9444,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9645,
+      "trainRocAuc": 0.9979,
+      "trainPrAuc": 0.998,
+      "trainBalancedAccuracy": 0.9642,
+      "trainConfusionMatrix": [
+        [
+          66,
+          4
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 12,
+      "trainLoss": 0.1873,
+      "trainAccuracy": 0.9784,
+      "validationLoss": 0.1807,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": -0.0067,
+      "trainPrecision": 0.9714,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9784,
+      "trainRocAuc": 0.9983,
+      "trainPrAuc": 0.9983,
+      "trainBalancedAccuracy": 0.9785,
+      "trainConfusionMatrix": [
+        [
+          68,
+          2
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 13,
+      "trainLoss": 0.1716,
+      "trainAccuracy": 0.9712,
+      "validationLoss": 0.1661,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": -0.0055,
+      "trainPrecision": 0.971,
+      "trainRecall": 0.971,
+      "trainF1": 0.971,
+      "trainRocAuc": 0.9988,
+      "trainPrAuc": 0.9987,
+      "trainBalancedAccuracy": 0.9712,
+      "trainConfusionMatrix": [
+        [
+          68,
+          2
+        ],
+        [
+          2,
+          67
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 14,
+      "trainLoss": 0.1552,
+      "trainAccuracy": 0.9856,
+      "validationLoss": 0.1679,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0127,
+      "trainPrecision": 0.9855,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9855,
+      "trainRocAuc": 0.9992,
+      "trainPrAuc": 0.9992,
+      "trainBalancedAccuracy": 0.9856,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 15,
+      "trainLoss": 0.1457,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1649,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0192,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 16,
+      "trainLoss": 0.1406,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1556,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0151,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 17,
+      "trainLoss": 0.1308,
+      "trainAccuracy": 0.9856,
+      "validationLoss": 0.1523,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": 0.0216,
+      "trainPrecision": 0.9855,
+      "trainRecall": 0.9855,
+      "trainF1": 0.9855,
+      "trainRocAuc": 0.9992,
+      "trainPrAuc": 0.9992,
+      "trainBalancedAccuracy": 0.9856,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          1,
+          68
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 18,
+      "trainLoss": 0.1213,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1533,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.032,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 19,
+      "trainLoss": 0.1159,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.154,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0381,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 2
+    },
+    {
+      "epoch": 20,
+      "trainLoss": 0.1104,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1412,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": 0.0308,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 21,
+      "trainLoss": 0.1072,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1335,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0263,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 22,
+      "trainLoss": 0.1007,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1357,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.035,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9994,
+      "trainPrAuc": 0.9994,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 23,
+      "trainLoss": 0.0923,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.134,
+      "validationAccuracy": 0.9333,
+      "validationF1": 0.9333,
+      "trainValidationLossGap": 0.0417,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9996,
+      "trainPrAuc": 0.9996,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9333,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9333,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9333,
+      "validationMatthewsCorrelation": 0.8667,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 2
+    },
+    {
+      "epoch": 24,
+      "trainLoss": 0.0872,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1301,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0429,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9998,
+      "trainPrAuc": 0.9998,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 25,
+      "trainLoss": 0.0839,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1256,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0417,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 0.9998,
+      "trainPrAuc": 0.9998,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 26,
+      "trainLoss": 0.0783,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.132,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0538,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 27,
+      "trainLoss": 0.0712,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1289,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.0577,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 2
+    },
+    {
+      "epoch": 28,
+      "trainLoss": 0.0692,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1294,
+      "validationAccuracy": 0.9333,
+      "validationF1": 0.9333,
+      "trainValidationLossGap": 0.0602,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9333,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9333,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9333,
+      "validationMatthewsCorrelation": 0.8667,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 3
+    },
+    {
+      "epoch": 29,
+      "trainLoss": 0.066,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1206,
+      "validationAccuracy": 0.9333,
+      "validationF1": 0.9333,
+      "trainValidationLossGap": 0.0546,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9333,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9333,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9333,
+      "validationMatthewsCorrelation": 0.8667,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 30,
+      "trainLoss": 0.0604,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1111,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0507,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 31,
+      "trainLoss": 0.0575,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1116,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0541,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 32,
+      "trainLoss": 0.055,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1161,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0611,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9911,
+      "validationPrAuc": 0.9922,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 2
+    },
+    {
+      "epoch": 33,
+      "trainLoss": 0.0531,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.1065,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0534,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 34,
+      "trainLoss": 0.052,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.1067,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0547,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 35,
+      "trainLoss": 0.0506,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1041,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0535,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 36,
+      "trainLoss": 0.0475,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.1082,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0607,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 37,
+      "trainLoss": 0.0468,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.107,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0603,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 2
+    },
+    {
+      "epoch": 38,
+      "trainLoss": 0.0446,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.103,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0584,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 39,
+      "trainLoss": 0.0438,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.1025,
+      "validationAccuracy": 1.0,
+      "validationF1": 1.0,
+      "trainValidationLossGap": 0.0586,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 1.0,
+      "validationRocAuc": 1.0,
+      "validationPrAuc": 1.0,
+      "validationBalancedAccuracy": 1.0,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 1.0,
+      "validationMatthewsCorrelation": 1.0,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 40,
+      "trainLoss": 0.0407,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.0967,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.056,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 41,
+      "trainLoss": 0.0408,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.103,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0622,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 42,
+      "trainLoss": 0.0414,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.0989,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0575,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 0
+    },
+    {
+      "epoch": 43,
+      "trainLoss": 0.0383,
+      "trainAccuracy": 0.9928,
+      "validationLoss": 0.0993,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9677,
+      "trainValidationLossGap": 0.061,
+      "trainPrecision": 0.9857,
+      "trainRecall": 1.0,
+      "trainF1": 0.9928,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 0.9929,
+      "trainConfusionMatrix": [
+        [
+          69,
+          1
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9375,
+      "validationRecall": 1.0,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "risingValidationLossEpochs": 1
+    },
+    {
+      "epoch": 44,
+      "trainLoss": 0.0379,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.111,
+      "validationAccuracy": 0.9333,
+      "validationF1": 0.9333,
+      "trainValidationLossGap": 0.0731,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9333,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9956,
+      "validationPrAuc": 0.9958,
+      "validationBalancedAccuracy": 0.9333,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9333,
+      "validationMatthewsCorrelation": 0.8667,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 2
+    },
+    {
+      "epoch": 45,
+      "trainLoss": 0.0357,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.1048,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0691,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9911,
+      "validationPrAuc": 0.9922,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 3
+    },
+    {
+      "epoch": 46,
+      "trainLoss": 0.0322,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.1049,
+      "validationAccuracy": 0.9333,
+      "validationF1": 0.9333,
+      "trainValidationLossGap": 0.0727,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 0.9333,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9911,
+      "validationPrAuc": 0.9922,
+      "validationBalancedAccuracy": 0.9333,
+      "validationSpecificity": 0.9333,
+      "validationMacroF1": 0.9333,
+      "validationMatthewsCorrelation": 0.8667,
+      "validationConfusionMatrix": [
+        [
+          14,
+          1
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 4
+    },
+    {
+      "epoch": 47,
+      "trainLoss": 0.032,
+      "trainAccuracy": 1.0,
+      "validationLoss": 0.0989,
+      "validationAccuracy": 0.9667,
+      "validationF1": 0.9655,
+      "trainValidationLossGap": 0.0669,
+      "trainPrecision": 1.0,
+      "trainRecall": 1.0,
+      "trainF1": 1.0,
+      "trainRocAuc": 1.0,
+      "trainPrAuc": 1.0,
+      "trainBalancedAccuracy": 1.0,
+      "trainConfusionMatrix": [
+        [
+          70,
+          0
+        ],
+        [
+          0,
+          69
+        ]
+      ],
+      "validationPrecision": 1.0,
+      "validationRecall": 0.9333,
+      "validationRocAuc": 0.9911,
+      "validationPrAuc": 0.9922,
+      "validationBalancedAccuracy": 0.9667,
+      "validationSpecificity": 1.0,
+      "validationMacroF1": 0.9666,
+      "validationMatthewsCorrelation": 0.9354,
+      "validationConfusionMatrix": [
+        [
+          15,
+          0
+        ],
+        [
+          1,
+          14
+        ]
+      ],
+      "risingValidationLossEpochs": 5,
+      "overfitDetected": true
     }
   ]
 }

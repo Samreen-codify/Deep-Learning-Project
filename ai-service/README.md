@@ -112,19 +112,23 @@ cloning or pulling the repository to retrieve those files.
 
 ```bash
 # from ai-service/, after dataset-tools produced ../dataset
-python train.py --data-dir ../dataset --epochs 12 --backbone efficientnet_b0
+python train.py --data-dir ../dataset --epochs 50 --backbone efficientnet_b0
 python evaluate.py --data-dir ../dataset
 ```
 
 `train.py` uses a frozen backbone first (linear probe), then unfreezes the last block, applies
-strong augmentation, class weights and early stopping. It warns when a class has fewer than 100
-images. Per-epoch training and validation loss/accuracy are saved to
-`reports/training_history.json`, with the curves plotted in `reports/training_curves.png`. Training
-metrics are measured on the unaugmented training split for comparison with validation metrics.
-`--cv 5` runs stratified 5-fold cross-validation on train+val.
+strong augmentation and class weights. It runs up to 50 epochs by default and continues until
+validation loss has risen for five consecutive epochs while training loss continues to fall, or
+the epoch limit is reached. The overfit run is recorded, but the checkpoint restores the best
+validation PR-AUC/F1 epoch. Per-epoch training/validation metrics and curves are saved as the run
+progresses. Evaluation includes precision, recall, F1, macro-F1, balanced accuracy, specificity,
+MCC, ROC-AUC, PR-AUC and a confusion matrix. Training metrics are measured on the unaugmented
+training split for comparison with validation metrics. `--cv 5` runs stratified 5-fold
+cross-validation on train+val.
 
-`evaluate.py` writes `reports/metrics.json` (precision, recall, F1, ROC-AUC, confusion matrix) and
-`reports/confusion_matrix.png`. It also evaluates duplicate recall on
+`evaluate.py` writes `reports/metrics.json` with train/validation/test summaries plus the selected
+split's precision, recall, F1, macro-F1, balanced accuracy, specificity, MCC, ROC-AUC, PR-AUC and
+confusion matrix. It also writes `reports/confusion_matrix.png` and evaluates duplicate recall on
 `dataset/duplicate_test/{originals,variants}` pairs. `GET /metrics` then feeds the admin panel.
 
 Restart the service after training; `AI_MODE=auto` picks the checkpoint up automatically.

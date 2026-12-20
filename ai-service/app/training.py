@@ -8,8 +8,11 @@ import torch
 import torch.nn as nn
 from sklearn.metrics import (
     accuracy_score,
+    average_precision_score,
+    balanced_accuracy_score,
     confusion_matrix,
     f1_score,
+    matthews_corrcoef,
     precision_score,
     recall_score,
     roc_auc_score,
@@ -116,19 +119,36 @@ def compute_metrics(probabilities: np.ndarray, labels: np.ndarray, threshold: fl
     if len(labels) == 0:
         return {"samples": 0}
     predictions = (probabilities >= threshold).astype(int)
+    matrix = confusion_matrix(labels, predictions, labels=[0, 1])
+    true_negative, false_positive, false_negative, true_positive = matrix.ravel()
+    has_both_classes = len(np.unique(labels)) > 1
     metrics: dict = {
         "samples": int(len(labels)),
         "accuracy": round(float(accuracy_score(labels, predictions)), 4),
+        "balancedAccuracy": (
+            round(float(balanced_accuracy_score(labels, predictions)), 4) if has_both_classes else None
+        ),
         "precision": round(float(precision_score(labels, predictions, zero_division=0)), 4),
         "recall": round(float(recall_score(labels, predictions, zero_division=0)), 4),
         "f1": round(float(f1_score(labels, predictions, zero_division=0)), 4),
-        "confusionMatrix": confusion_matrix(labels, predictions, labels=[0, 1]).tolist(),
+        "macroF1": round(float(f1_score(labels, predictions, average="macro", zero_division=0)), 4),
+        "specificity": (
+            round(float(true_negative / (true_negative + false_positive)), 4)
+            if true_negative + false_positive
+            else None
+        ),
+        "matthewsCorrelation": (
+            round(float(matthews_corrcoef(labels, predictions)), 4) if has_both_classes else None
+        ),
+        "confusionMatrix": matrix.tolist(),
         "threshold": threshold,
     }
-    if len(set(labels.tolist())) > 1:
+    if has_both_classes:
         metrics["rocAuc"] = round(float(roc_auc_score(labels, probabilities)), 4)
+        metrics["prAuc"] = round(float(average_precision_score(labels, probabilities)), 4)
     else:
         metrics["rocAuc"] = None
+        metrics["prAuc"] = None
     return metrics
 
 
